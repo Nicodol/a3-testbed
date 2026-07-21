@@ -1,0 +1,9 @@
+name: Never due (Feb 31)
+on:
+  schedule:
+    - cron: "0 0 31 2 *"
+jobs:
+  never:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "you should never see me"

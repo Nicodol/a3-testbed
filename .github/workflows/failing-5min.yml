@@ -1,0 +1,11 @@
+name: Failing job (every 5 min)
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "this job always fails, on purpose"
+          exit 1

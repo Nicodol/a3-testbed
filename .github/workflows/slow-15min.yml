@@ -1,0 +1,9 @@
+name: Slow job (every 15 min, ~3 min run)
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+jobs:
+  slow:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 180 && echo "done slowly"

@@ -1,0 +1,9 @@
+name: Every 15 minutes
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "tick $(date -u)"

@@ -1,0 +1,9 @@
+name: No schedule (push only)
+on:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "push build, must NOT appear in Cronwake"

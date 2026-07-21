@@ -1,0 +1,9 @@
+name: Daily backup (03:00 UTC)
+on:
+  schedule:
+    - cron: "0 3 * * *"
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "pretend backup"

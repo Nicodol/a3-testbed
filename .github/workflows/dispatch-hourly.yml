@@ -1,0 +1,10 @@
+name: Dispatchable hourly
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch: {}
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "dispatchable tick"

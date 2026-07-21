@@ -1,0 +1,10 @@
+name: Multi cron (10min + 20:45)
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+    - cron: "45 20 * * *"
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "multi tick"
